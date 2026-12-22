@@ -96,7 +96,6 @@ export default function Footer() {
         .footer-brand .logo-icon {
           width: 38px;
           height: 38px;
-          background: linear-gradient(135deg, #C9A84C, #E8C878);
           border-radius: 10px;
           display: flex;
           align-items: center;
@@ -243,11 +242,20 @@ export default function Footer() {
           {/* Brand Column */}
           <div className="footer-brand">
             <Link href="/" className="logo">
-              <div className="logo-icon">
-                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" />
-                </svg>
-              </div>
+             <div className="logo-icon">
+  <img
+    src="/away.jpeg"
+    alt="AwayHome Logo"
+    width="38"
+    height="38"
+    style={{
+      width: '38px',
+      height: '38px',
+      objectFit: 'contain',
+      borderRadius: '8px'
+    }}
+  />
+</div>
               <span className="logo-text">Away<span>Home</span></span>
             </Link>
 
